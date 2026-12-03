@@ -95,12 +95,12 @@ const gallery = [
   {
     title: "Warisan Budaya",
     image:
-      "/images/Warisan budaya.jpg"
+      "/images/Warisan Budaya.jpg"
   },
   {
     title: "Kehidupan Masyarakat",
     image:
-      "/images/Kehidupan masyarakat.jpg"
+      "/images/Kehidupan Masyarakat.jpg"
   }
 ];
 
