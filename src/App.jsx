@@ -9,7 +9,7 @@ const traditions = [
     location: "Cilacap dan daerah pesisir",
     category: "Tradisi Adat",
     image:
-      "/public/images/Sedekah laut.jpg",
+      "/images/Sedekah laut.jpg",
     description:
       "Sedekah Laut merupakan tradisi masyarakat nelayan sebagai ungkapan rasa syukur atas hasil laut dan rezeki yang diberikan Tuhan.",
     history:
@@ -30,7 +30,7 @@ const traditions = [
     location: "Surakarta",
     category: "Tradisi Keagamaan",
     image:
-      "/public/images/Sekaten_ Jawa_.jpg",
+      "/images/Sekaten_ Jawa_.jpg",
     description:
       "Sekaten merupakan tradisi untuk memperingati kelahiran Nabi Muhammad SAW yang berkembang di lingkungan Keraton Surakarta.",
     history:
@@ -50,7 +50,7 @@ const traditions = [
     location: "Kota Semarang",
     category: "Tradisi Masyarakat",
     image:
-      "/public/images/Dugderan.jpg",
+      "/images/Dugderan.jpg",
     description:
       "Dugderan merupakan tradisi khas Semarang untuk menyambut datangnya bulan suci Ramadan.",
     history:
@@ -70,7 +70,7 @@ const traditions = [
     location: "Boyolali dan sekitarnya",
     category: "Tradisi Adat",
     image:
-      "/public/images/Sadranan.jpg",
+      "/images/Sadranan.jpg",
     description:
       "Sadranan atau Nyadran merupakan tradisi untuk mendoakan leluhur dan menjaga hubungan kekeluargaan.",
     history:
@@ -90,17 +90,17 @@ const gallery = [
   {
     title: "Keindahan Pesisir",
     image:
-      "/public/images/Keindahan pesisir.jpg"
+      "/images/Keindahan pesisir.jpg"
   },
   {
     title: "Warisan Budaya",
     image:
-      "/public/images/Warisan budaya.jpg"
+      "/images/Warisan budaya.jpg"
   },
   {
     title: "Kehidupan Masyarakat",
     image:
-      "/public/images/Kehidupan masyarakat.jpg"
+      "/images/Kehidupan masyarakat.jpg"
   }
 ];
 
@@ -285,7 +285,7 @@ function App() {
         <section className="featured">
           <div className="featured-image">
             <img
-              src="/public/images/Sedekah laut.jpg"
+              src="/images/Sedekah laut.jpg"
               alt="Pemandangan laut"
             />
           </div>
