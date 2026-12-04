@@ -8,7 +8,7 @@
   --white: #ffffff;
   --dark: #28251f;
   --brown: #a36e43;
-  --brown-dark: #68452e;
+  --brown-dark: #825232;
   --muted: #81796e;
   --border: #e7dfd3;
 }
@@ -131,7 +131,7 @@ h1, h2, h3, p {
   padding: 80px 9%;
   color: white;
   background:
-    url("https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=2000&q=90")
+    url("/images/Jawa\ Tengah.jpg")
     center/cover no-repeat;
 }
 
@@ -200,7 +200,7 @@ h1, h2, h3, p {
 }
 
 .btn-primary:hover {
-  background: #80552f;
+  background: #825232;
   transform: translateY(-3px);
 }
 

@@ -116,7 +116,7 @@ function App() {
       {/* NAVBAR */}
       <header className="navbar">
         <a href="#home" className="logo" onClick={closeMenu}>
-          JELAJAH<span>JATENG.</span>
+          MENELUSURI<span>JATENG.</span>
         </a>
 
         <button
@@ -418,7 +418,7 @@ function App() {
       {/* FOOTER */}
       <footer className="footer">
         <a href="#home" className="logo">
-          JELAJAH<span>JATENG.</span>
+          MENELUSURI<span>JATENG.</span>
         </a>
 
         <p>
